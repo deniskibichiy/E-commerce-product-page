@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 0 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: "Kumbh Sans", sans-serif;
+    background-color: hsl(0, 0%, 100%);
+}
+
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+.images img {
+    width: 30px;
+    height: auto;
+}
+
+.images {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: hsl(219, 9%, 45%);;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+    border-bottom: 2px solid hsl(220, 14%, 75%);
+}
+
+header div:nth-child(1) {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+
+header div:nth-child(1) nav {
+    display: flex;
+    gap: 15px;
+}
+
+.left-image img{
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+.main-container {
+    display: flex;
+    gap: 80px;
+    padding: 50px 100px;
+}
+
+
+.main-container div {
+    width: min (50%, 400px);
+}
+
+.image-items {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.image-items img {
+    width: 92px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 60px 0;
+}
+
+
+.cart-size {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+
+.cart-size button {
+    background-color:  hsl(26, 100%, 55%);
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    font-size: 12px;
+    justify-content: center;
+}
+
+.cart-size button img {
+    height: 18px;
+}
+
+.span-div {
+    width: 150px;
+    display: flex;
+    justify-content: space-between;
+    background-color: hsl(223, 64%, 98%);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+h3 {
+    color: hsl(219, 9%, 45%);
+    text-transform: uppercase;
+}
+
+.discount :nth-child(1) {
+    font-weight: 700;
+}
+
+.discount :nth-child(2) {
+    background-color: black;
+    color: white;
+    margin-left: 10px;
+    padding: 3px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.price div:nth-child(2) span {
+    text-decoration: line-through;
+    color: hsl(219, 9%, 45%);;
+}
+
+p{
+    color: hsl(219, 9%, 45%);;
+}
